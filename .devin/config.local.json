@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(npm i)",
+      "Exec(npx playwright)",
+      "Exec(mkdir)",
+      "Exec(npm test)"
+    ]
+  }
+}
